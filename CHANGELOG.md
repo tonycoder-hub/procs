@@ -14,6 +14,7 @@
 * [Added] WorkDir column for Windows (current working directory)
 * [Added] `--thread` support for Windows
 * [Changed] Group and Gid columns for Windows read the process token only when the column is displayed
+* [Fixed] Match a keyword against the displayed TTY name (#182)
 * [Fixed] ReadBytes / WriteBytes divided by a mis-scaled interval (seconds added to milliseconds)
 * [Fixed] Fix invalid JSON output when a column is skipped by --only or --tree
 

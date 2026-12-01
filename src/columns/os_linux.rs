@@ -571,7 +571,7 @@ nonnumeric_search = false
 kind = "Tty"
 style = "BrightWhite|Black"
 numeric_search = false
-nonnumeric_search = false
+nonnumeric_search = true
 [[columns]]
 kind = "UsageCpu"
 style = "ByPercentage"
@@ -646,7 +646,7 @@ align = "Right"
 kind = "Tty"
 style = "BrightWhite|Black"
 numeric_search = false
-nonnumeric_search = false
+nonnumeric_search = true
 align = "Left"
 [[columns]]
 kind = "UsageCpu"
@@ -902,6 +902,7 @@ style = "BrightWhite"
 [[columns]]
 kind = "Tty"
 style = "White"
+nonnumeric_search = true
 [[columns]]
 kind = "UdpPort"
 style = "White"

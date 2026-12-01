@@ -23,7 +23,7 @@ align = "Left"
 kind = "Tty"
 style = "BrightWhite|Black"
 numeric_search = false
-nonnumeric_search = false
+nonnumeric_search = true
 align = "Left"
 
 [[columns]]

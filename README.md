@@ -181,7 +181,7 @@ procs
 
 ### Search by non-numeric keyword
 
-If you add any keyword as argument, it is matched to `USER`, `Command` by default.
+If you add any keyword as argument, it is matched to `USER`, `TTY`, and `Command` by default. `TTY` matches the whole device name (`pts/1` does not also match `pts/10`).
 
 ```console
 procs zsh
